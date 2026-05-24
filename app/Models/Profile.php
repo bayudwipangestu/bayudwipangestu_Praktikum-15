@@ -6,9 +6,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class Profile extends Model
 {
-    protected $fillable = ['user_id', 'bio', 'avatar', 'phone'];
+    protected $fillable = [
+        'user_id',
+        'phone',
+        'bio'
+    ];
 
-    // Relasi One-to-One ke model User
     public function user()
     {
         return $this->belongsTo(User::class);
